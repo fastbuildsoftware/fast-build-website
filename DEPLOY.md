@@ -55,4 +55,4 @@ Redirect: In Vercel Domains, set **www → fastbuildinc.com** (or the reverse) s
 
 ## 5. FormSubmit (contact form)
 
-Confirm `software@fastbuildinc.com` with FormSubmit if submissions fail. Optional: set `VITE_CONTACT_FORM_ENDPOINT` in Vercel **Environment Variables**.
+Confirm `estimates@fastbuildinc.com` with FormSubmit if submissions fail. Optional: set `VITE_CONTACT_FORM_ENDPOINT` in Vercel **Environment Variables**.

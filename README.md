@@ -23,7 +23,7 @@ Static files: `public/robots.txt`, `public/sitemap.xml`, `public/site.webmanifes
 
 ## Contact form
 
-Submissions are sent via [FormSubmit](https://formsubmit.co) to `software@fastbuildinc.com` by default. On first use, FormSubmit may ask you to confirm that address via email. Set `VITE_CONTACT_FORM_ENDPOINT` to point at your own form handler if you prefer another provider.
+Submissions are sent via [FormSubmit](https://formsubmit.co) to `estimates@fastbuildinc.com` by default. On first use, FormSubmit may ask you to confirm that address via email. Set `VITE_CONTACT_FORM_ENDPOINT` to point at your own form handler if you prefer another provider.
 
 ## Branding
 

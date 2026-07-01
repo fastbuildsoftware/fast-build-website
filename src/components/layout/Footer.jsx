@@ -59,13 +59,13 @@ export default function Footer() {
                 <Phone className="w-4 h-4 mt-0.5 flex-shrink-0" />
                 <span className="font-mono">(845) 774-5616</span>
               </a>
-              <a href="mailto:software@fastbuildinc.com" className="flex items-start gap-3 text-sm text-white/50 hover:text-white transition-colors">
+              <a href="mailto:estimates@fastbuildinc.com" className="flex items-start gap-3 text-sm text-white/50 hover:text-white transition-colors">
                 <Mail className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                software@fastbuildinc.com
+                estimates@fastbuildinc.com
               </a>
               <div className="flex items-start gap-3 text-sm text-white/50">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span className="font-mono">78 Huschke Rd<br />Hurleyville, NY 12747</span>
+                <span className="font-mono">35 Lake Street<br />Liberty, NY 12754</span>
               </div>
               <div className="flex items-start gap-3 text-sm text-white/50">
                 <Clock className="w-4 h-4 mt-0.5 flex-shrink-0" />

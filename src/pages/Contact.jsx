@@ -56,8 +56,8 @@ export default function Contact() {
                       </div>
                       <span className="text-xs font-semibold tracking-wider uppercase text-muted-foreground">Email</span>
                     </div>
-                    <a href="mailto:software@fastbuildinc.com" className="text-lg font-semibold hover:text-primary transition-colors break-all">
-                      software@fastbuildinc.com
+                    <a href="mailto:estimates@fastbuildinc.com" className="text-lg font-semibold hover:text-primary transition-colors break-all">
+                      estimates@fastbuildinc.com
                     </a>
                   </div>
 
@@ -71,12 +71,12 @@ export default function Contact() {
                     </div>
                     <address className="not-italic">
                       <p className="text-2xl lg:text-3xl font-display font-bold font-mono leading-snug">
-                        78 Huschke Rd
+                        35 Lake Street
                       </p>
                       <p className="text-2xl lg:text-3xl font-display font-bold font-mono leading-snug">
-                        Hurleyville, NY
+                        Liberty, NY
                       </p>
-                      <p className="text-lg font-mono text-muted-foreground mt-1">12747</p>
+                      <p className="text-lg font-mono text-muted-foreground mt-1">12754</p>
                     </address>
                   </div>
 

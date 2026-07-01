@@ -14,17 +14,17 @@ export const business = {
   name: siteName,
   legalName: 'Fast Build Inc.',
   telephone: '+1-845-774-5616',
-  email: 'software@fastbuildinc.com',
+  email: 'estimates@fastbuildinc.com',
   address: {
-    street: '78 Huschke Rd',
-    city: 'Hurleyville',
+    street: '35 Lake Street',
+    city: 'Liberty',
     region: 'NY',
-    postalCode: '12747',
+    postalCode: '12754',
     country: 'US',
   },
   geo: {
-    latitude: 41.7402,
-    longitude: -74.6601,
+    latitude: 41.7976,
+    longitude: -74.7463,
   },
   areaServed: [
     'New York State',

@@ -179,8 +179,8 @@ export default function About() {
                 From camps and bungalow colonies to new residential developments and commercial facilities — we deliver results wherever you need us.
               </p>
               <address className="not-italic font-mono text-sm text-white/40 space-y-1">
-                <p>78 Huschke Rd</p>
-                <p>Hurleyville, NY 12747</p>
+                <p>35 Lake Street</p>
+                <p>Liberty, NY 12754</p>
                 <p>(845) 774-5616</p>
               </address>
             </div>

@@ -1,4 +1,4 @@
-const DEFAULT_ENDPOINT = 'https://formsubmit.co/ajax/software@fastbuildinc.com';
+const DEFAULT_ENDPOINT = 'https://formsubmit.co/ajax/estimates@fastbuildinc.com';
 
 export async function submitContactForm(form) {
   const endpoint = import.meta.env.VITE_CONTACT_FORM_ENDPOINT || DEFAULT_ENDPOINT;
