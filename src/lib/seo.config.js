@@ -139,25 +139,45 @@ function parseHours(hoursStr) {
   };
 }
 
+function expandDays(daysStr) {
+  const dayOrder = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+  const dayMap = {
+    Mon: 'https://schema.org/Monday',
+    Tue: 'https://schema.org/Tuesday',
+    Wed: 'https://schema.org/Wednesday',
+    Thu: 'https://schema.org/Thursday',
+    Fri: 'https://schema.org/Friday',
+    Sat: 'https://schema.org/Saturday',
+    Sun: 'https://schema.org/Sunday',
+  };
+
+  const range = daysStr.match(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s*[–-]\s*(Mon|Tue|Wed|Thu|Fri|Sat|Sun)$/);
+  if (range) {
+    const start = dayOrder.indexOf(range[1]);
+    const end = dayOrder.indexOf(range[2]);
+    return dayOrder.slice(start, end + 1).map((d) => dayMap[d]);
+  }
+
+  const single = dayOrder.find((d) => daysStr.trim() === d);
+  return single ? [dayMap[single]] : [];
+}
+
 export function buildOpeningHoursSpecification() {
-  const weekdays = businessHours.find((h) => h.days.includes('Mon'));
-  if (!weekdays || weekdays.hours === 'Closed') return [];
-  const parsed = parseHours(weekdays.hours);
-  if (!parsed) return [];
-  return [
-    {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: [
-        'https://schema.org/Monday',
-        'https://schema.org/Tuesday',
-        'https://schema.org/Wednesday',
-        'https://schema.org/Thursday',
-        'https://schema.org/Friday',
-      ],
-      opens: parsed.opens,
-      closes: parsed.closes,
-    },
-  ];
+  return businessHours
+    .filter((h) => h.hours !== 'Closed')
+    .map((h) => {
+      const parsed = parseHours(h.hours);
+      if (!parsed) return null;
+      const dayOfWeek = expandDays(h.days);
+      if (!dayOfWeek.length) return null;
+      return {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek,
+        opens: parsed.opens,
+        closes: parsed.closes,
+      };
+    })
+    .filter(Boolean);
 }
 
 export function buildLocalBusinessSchema() {
