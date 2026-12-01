@@ -11,7 +11,7 @@ const mainServices = [
     num: '01',
     title: 'Residential Construction',
     description: 'From custom homes to complete renovations, we build living spaces that stand the test of time. Our residential team handles framing, roofing, siding, interior finishes, and everything in between — all on an accelerated timeline without cutting corners.',
-    features: ['Custom Home Builds', 'Additions & Extensions', 'Full Renovations', 'Kitchen & Bath Remodels'],
+    features: ['Single-Family Homes', 'Multimillion-Dollar Residences', 'Multifamily Developments', 'Renovations & Additions'],
     image: images.residential,
     icon: Home,
   },
@@ -35,11 +35,11 @@ const mainServices = [
 
 const additionalServices = [
   { icon: Hammer, title: 'Framing', desc: 'Structural framing for all building types' },
-  { icon: Ruler, title: 'Site Planning', desc: 'Complete site preparation and planning' },
-  { icon: ClipboardCheck, title: 'Project Management', desc: 'End-to-end project oversight and coordination' },
+  { icon: Ruler, title: 'Early Planning', desc: "Efficient plans that don't push up construction costs" },
+  { icon: ClipboardCheck, title: 'Permits & C of O', desc: 'From permit approval to Certificate of Occupancy' },
   { icon: Wrench, title: 'Renovations', desc: 'Modernize and upgrade existing structures' },
   { icon: HardHat, title: 'General Contracting', desc: 'Full GC services from permits to punch list' },
-  { icon: ShieldCheck, title: 'Code Compliance', desc: 'Ensuring all work meets local building codes' },
+  { icon: ShieldCheck, title: 'Property & Investment Analysis', desc: 'Property research and pricing built around your needs' },
 ];
 
 export default function Services() {
@@ -58,7 +58,7 @@ export default function Services() {
               What we <span className="text-primary">build</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl leading-relaxed">
-              As a licensed general contractor, we handle every aspect of your construction project — residential, commercial, or specialized camp build-outs. Fast, right, and built to last.
+              We handle your project from start to finish: planning, permits, construction, and the Certificate of Occupancy. We build everything from single-family homes to multimillion-dollar residences, and from small renovations to large multifamily developments.
             </p>
           </motion.div>
         </div>

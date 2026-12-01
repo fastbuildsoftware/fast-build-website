@@ -17,7 +17,7 @@ export default function CTASection() {
             Ready to build<span className="text-primary">?</span>
           </h2>
           <p className="text-lg text-white/60 max-w-xl mx-auto mb-10">
-            Let's discuss your next project. Whether residential, commercial, or camp construction — we'll get it done fast and right.
+            Experience you can trust, guidance you can count on, and results built to last. Let's talk about your project.
           </p>
           <Link
             to="/contact"

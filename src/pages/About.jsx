@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin, Clock, Award, Users } from 'lucide-react';
+import { ArrowRight, MapPin, Users, ClipboardCheck, Ruler, LineChart } from 'lucide-react';
 import AnimatedSection from '../components/shared/AnimatedSection';
 import SectionLabel from '../components/shared/SectionLabel';
 
@@ -9,31 +9,31 @@ import { images } from '@/lib/images';
 const timeline = [
   {
     num: '01',
-    title: 'Raw Site',
-    description: 'Every great project starts with a vision and a piece of land. We evaluate the site, plan the foundation, and prepare for what\'s to come.',
+    title: 'Planning',
+    description: "We get involved early so your plans are designed efficiently and don't push up construction costs for no good reason. We help you make the right decisions before the first shovel hits the ground.",
   },
   {
     num: '02',
-    title: 'Foundation & Framing',
-    description: 'The skeleton of your building takes shape. Our expert framers work efficiently to bring the structure to life, always ahead of schedule.',
+    title: 'Permits',
+    description: 'We handle the permitting process for you, so your project is approved and ready to move forward without the guesswork.',
   },
   {
     num: '03',
-    title: 'Systems & Enclosure',
-    description: 'Electrical, plumbing, HVAC — all critical systems are installed by licensed professionals. The building is enclosed and weatherproofed.',
+    title: 'Construction',
+    description: "We build your project from the ground up, priced around your needs and the level of finish you want. We're with you at every step, answering your questions along the way.",
   },
   {
     num: '04',
-    title: 'Finishing & Delivery',
-    description: 'Interior finishes, fixtures, landscaping — every detail is perfected. We deliver a project you\'re proud to call yours.',
+    title: 'Certificate of Occupancy',
+    description: "We see it through to the Certificate of Occupancy, all the way to a home that's ready to move into.",
   },
 ];
 
 const values = [
-  { icon: Clock, title: 'Speed', desc: 'We don\'t just promise fast — we deliver it. Our crews work efficiently without cutting corners.' },
-  { icon: Award, title: 'Quality', desc: 'Every nail, every joint, every finish meets the highest standards of craftsmanship.' },
-  { icon: Users, title: 'Community', desc: 'We\'re not just building structures — we\'re building lasting relationships with every client we serve.' },
-  { icon: MapPin, title: 'Regional Expertise', desc: 'Deep knowledge of codes, terrain, and conditions across the areas we serve gives us an edge on every project.' },
+  { icon: ClipboardCheck, title: 'Start to Finish', desc: 'Planning, permits, construction, and the Certificate of Occupancy. We handle your whole project, all the way to move-in.' },
+  { icon: Users, title: 'Guidance at Every Step', desc: 'We guide you, answer your questions, and help you make the right decisions throughout your project.' },
+  { icon: Ruler, title: 'Smart Early Planning', desc: "We get involved early so your plans are designed efficiently and don't drive up construction costs unnecessarily." },
+  { icon: LineChart, title: 'Investment Support', desc: 'We research properties, help you analyze an investment, and price your project around your needs and finish level.' },
 ];
 
 export default function About() {
@@ -49,10 +49,10 @@ export default function About() {
           >
             <SectionLabel label="About Fast Build" />
             <h1 className="text-5xl lg:text-7xl font-display font-extrabold tracking-tight mb-6">
-              Built on <span className="text-primary">trust</span>
+              Not a typical <span className="text-primary">construction company</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl leading-relaxed">
-              We're a general contractor serving New York and surrounding areas with residential and commercial construction that's fast, reliable, and built to last.
+              We handle your project from start to finish: planning, permits, construction, and the Certificate of Occupancy, all the way to a home that's ready to move into.
             </p>
           </motion.div>
         </div>
@@ -70,20 +70,42 @@ export default function About() {
                 </div>
               </div>
               <div>
+                <SectionLabel label="Our Founder" />
                 <h2 className="text-3xl lg:text-4xl font-display font-bold tracking-tight mb-6">
-                  Your trusted GC, doing everything <span className="text-primary">fast and great</span>
+                  Founded by <span className="text-primary">Abraham Mizrahi</span>
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Fast Build Inc. was founded on a simple principle: construction doesn't have to be slow to be good. We've built our reputation on delivering high-quality residential and commercial projects ahead of schedule for clients across New York and beyond.
+                    Fast Build was founded by Abraham Mizrahi, a high-energy builder who has worked in electrical and construction since he was 13. Decades on the job have given him a deep, instinctive understanding of how buildings come together.
                   </p>
                   <p>
-                    We specialize in camp build-outs, custom homes, and large-scale commercial facilities throughout the region. Our experienced team handles every phase of construction with the same commitment to speed and excellence.
-                  </p>
-                  <p>
-                    As a full-service general contractor, we manage every detail — from permits and planning to the final punch list. When you work with Fast Build, you get a partner who treats your project like their own.
+                    Beyond construction, Abraham owns real estate across many markets and is known for helping people well beyond his business, and he brings that same care to every client.
                   </p>
                 </div>
+              </div>
+            </div>
+          </AnimatedSection>
+        </div>
+      </section>
+
+      {/* Support before construction */}
+      <section className="pb-32">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <AnimatedSection>
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+              <div>
+                <SectionLabel label="How We Work" />
+                <h2 className="text-3xl lg:text-4xl font-display font-bold tracking-tight">
+                  Our support starts <span className="text-primary">before the first shovel</span> hits the ground
+                </h2>
+              </div>
+              <div className="space-y-4 text-muted-foreground leading-relaxed">
+                <p>
+                  We research properties, help you analyze an investment, and price your project around your needs and the level of finish you want, because no two clients are alike.
+                </p>
+                <p>
+                  We build everything from single-family homes to multimillion-dollar residences, and from small renovations to large multifamily developments.
+                </p>
               </div>
             </div>
           </AnimatedSection>
@@ -96,7 +118,7 @@ export default function About() {
           <AnimatedSection>
             <SectionLabel label="Our Values" />
             <h2 className="text-3xl lg:text-4xl font-display font-bold tracking-tight mb-16">
-              What drives us
+              Why clients choose us
             </h2>
           </AnimatedSection>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -121,7 +143,7 @@ export default function About() {
           <AnimatedSection>
             <SectionLabel label="The Build Process" />
             <h2 className="text-3xl lg:text-4xl font-display font-bold tracking-tight mb-20">
-              From raw earth to <span className="text-primary">finished structure</span>
+              From first plans to <span className="text-primary">move-in ready</span>
             </h2>
           </AnimatedSection>
 
@@ -173,10 +195,10 @@ export default function About() {
                 Proudly serving New York & beyond
               </h2>
               <p className="text-white/60 leading-relaxed mb-4">
-                Fast Build works with residential and commercial clients across New York State and surrounding regions. We bring the same speed, quality, and personal attention to every project — whether it's a camp build-out, a custom home, or a commercial facility.
+                Fast Build works with clients across New York State and surrounding regions. We bring the same guidance and personal attention to every project, from single-family homes to multimillion-dollar residences.
               </p>
               <p className="text-white/60 leading-relaxed mb-10">
-                From camps and bungalow colonies to new residential developments and commercial facilities — we deliver results wherever you need us.
+                From small renovations to large multifamily developments, we're with you at every step.
               </p>
               <address className="not-italic font-mono text-sm text-white/40 space-y-1">
                 <p>35 Lake Street</p>
@@ -193,10 +215,10 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 text-center">
           <AnimatedSection>
             <h2 className="text-3xl lg:text-5xl font-display font-bold tracking-tight mb-6">
-              Ready to start your <span className="text-primary">project</span>?
+              Experience you can <span className="text-primary">trust</span>
             </h2>
             <p className="text-muted-foreground max-w-lg mx-auto mb-10">
-              Get in touch today for a free consultation and estimate.
+              Guidance you can count on, and results built to last. Get in touch today to start planning your project.
             </p>
             <Link
               to="/contact"

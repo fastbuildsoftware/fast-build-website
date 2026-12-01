@@ -35,10 +35,13 @@ export const business = {
   priceRange: '$$',
   services: [
     'Residential Construction',
+    'Multifamily Development',
     'Commercial Construction',
     'Camp Build-Outs',
     'Renovations',
     'Project Management',
+    'Permits & Certificate of Occupancy',
+    'Property & Investment Analysis',
   ],
 };
 
@@ -68,9 +71,9 @@ export const routes = {
   '/about': {
     title: `About Us | ${siteName}`,
     description:
-      'Meet Fast Build Inc., your trusted general contractor serving New York and beyond. Craftsmanship, speed without shortcuts, and projects across residential and commercial construction.',
+      'Fast Build Inc. was founded by builder Abraham Mizrahi. We handle your project from start to finish: planning, permits, construction, and the Certificate of Occupancy, all the way to move-in.',
     keywords:
-      'about Fast Build Inc, New York general contractor, licensed contractor NY, residential and commercial builder',
+      'about Fast Build Inc, Abraham Mizrahi, New York general contractor, permits and certificate of occupancy, multifamily builder NY, custom home builder',
     image: `${siteUrl}/images/about-hero.png`,
     breadcrumbs: [
       { name: 'Home', path: '/' },

@@ -59,9 +59,9 @@ export default function HeroSection() {
             transition={{ delay: 0.7, duration: 0.8 }}
             className="mt-8 text-lg text-muted-foreground leading-relaxed max-w-lg"
           >
-            Residential and commercial construction done fast, done right.
-            From camp build-outs to full-scale projects — we deliver
-            excellence on every timeline.
+            We handle your project from start to finish: planning, permits,
+            construction, and the Certificate of Occupancy, all the way to a
+            home that's ready to move into.
           </motion.p>
 
           <motion.div
