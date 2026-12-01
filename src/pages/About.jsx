@@ -64,7 +64,7 @@ export default function About() {
           <AnimatedSection>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
               <div className="relative overflow-hidden aspect-[16/10]">
-                <img src={images.aboutHero} alt="Fast Build craftsman at work" className="w-full h-full object-cover" />
+                <img src={images.completed} alt="Completed Fast Build home ready to move into" className="w-full h-full object-cover" />
                 <div className="absolute bottom-6 left-6 bg-white/90 backdrop-blur-sm px-5 py-3">
                   <p className="text-xs font-mono text-muted-foreground tracking-wider">SERVING NY & BEYOND</p>
                 </div>

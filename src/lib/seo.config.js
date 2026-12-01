@@ -74,7 +74,7 @@ export const routes = {
       'Fast Build Inc. was founded by builder Abraham Mizrahi. We handle your project from start to finish: planning, permits, construction, and the Certificate of Occupancy, all the way to move-in.',
     keywords:
       'about Fast Build Inc, Abraham Mizrahi, New York general contractor, permits and certificate of occupancy, multifamily builder NY, custom home builder',
-    image: `${siteUrl}/images/about-hero.png`,
+    image: `${siteUrl}/images/completed.png`,
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'About', path: '/about' },
